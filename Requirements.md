@@ -1,18 +1,17 @@
-
-
 # Requirements
 
 ## Glossaries
 * **Admin**: A person who can manage everything on the system.
 * **Unregistered User**: A person who is anonymously viewing and searching posts, but can't do any editing.
 * **Registered User**: A person who has an account, can share posts and can see others' profiles.
+* **Special Registered User**: A person who has a registered user account, can share posts and events, and can see others' profiles.
 * **Username**: A specific handle that is unique for each registered user.
 * **Password**: A specific sequence of characters that will allow registered users to access to the system.
-* **Post**: A post that may contain photos, videos, times, audios and quotes.
+* **Musepost**: A post that may contain template album photos, audios and quotes.
 * **Quote**: Text explanation of the post.
-* **Event**: 
-* **Profile Page**: 
-* **Tags**: 
+* **Event**: A post that may contain location, date, photos, album photos, audios and quotes.
+* **Profile Page**: A page that holds information related to user.
+* **Tag**: A keyword for classifying posts and events.
 
 ## 1.Functional Requirements
 	
@@ -23,30 +22,30 @@
       * **1.1.1.1.1.** Unregistered users shall be able to register to the system.
       * **1.1.1.1.2.** Registration form contains mandatory fields which are username, password and e-mail address.
       * **1.1.1.1.3.** Unregistered Users shall be able to use authenticate with their Facebook accounts while registering.
-   * **1.1.1.2.** Unregistered Users shall be able to search, browse for posts, registered users and events.
-   * **1.1.1.3.** Unregistered Users should not be able to create new posts and events.
-   * **1.1.1.4.** Unregistered Users should not be able to like or comment posts and events.
+   * **1.1.1.2.** Unregistered Users shall be able to search, browse for museposts, registered users and events.
+   * **1.1.1.3.** Unregistered Users should not be able to create new museposts and events.
+   * **1.1.1.4.** Unregistered Users should not be able to like or comment museposts and events.
    * **1.1.1.5.** Unregistered Users should not be able to visit any profile page.
 
 * **1.1.2. Registered Users**
    * **1.1.2.1.** Registered users shall be able to login.
-   * **1.1.2.2.** Registered users shall be able to share posts.
-   * **1.1.2.3.** Registered users shall be able to search for posts, registered users and events.
+   * **1.1.2.2.** Registered users shall be able to share museposts.
+   * **1.1.2.3.** Registered users shall be able to search for museposts, registered users and events.
    * **1.1.2.4.** Registered users shall be able to change his/her password and e-mail.
-   * **1.1.2.5.** Registered users shall be able to leave a comment to a post and an event.
-   * **1.1.2.6.** Registered users shall be able to like a post and an event.
-   * **1.1.2.7.** Registered users shall be able to see a list of his/her posts in their profile page.
-   * **1.1.2.8.** Registered users shall be able to see a list of posts and events that he/she liked.
+   * **1.1.2.5.** Registered users shall be able to leave a comment to a musepost and an event.
+   * **1.1.2.6.** Registered users shall be able to like a musepost and an event.
+   * **1.1.2.7.** Registered users shall be able to see a list of his/her museposts in their profile page.
+   * **1.1.2.8.** Registered users shall be able to see a list of museposts and events that he/she liked.
     * **1.1.2.9. Special Registered Users**
         * **1.1.2.9.1.** Special Registered users shall be able to share events.
         * **1.1.2.9.2.** Special Registered users shall be able to see a list of his/her events in their profile page.
 
-* **1.1.3. Post Features**
-   * **1.1.3.1.** Registered Users shall be able to add photos to posts.
-   * **1.1.3.2.** Registered Users shall be able to add audio to posts.
-   * **1.1.3.3.** Registered Users shall be able to add video to posts.
-   * **1.1.3.4.** Registered Users shall be able to add quote to posts.
-   * **1.1.3.5.** Registered Users should be able to add tags to posts.
+* **1.1.3. Musepost Features**
+   * **1.1.3.1.** Registered Users shall be able to add photos to museposts.
+   * **1.1.3.2.** Registered Users shall be able to add audio to museposts.
+   * **1.1.3.3.** Registered Users shall be able to add video to museposts.
+   * **1.1.3.4.** Registered Users shall be able to add quote to museposts.
+   * **1.1.3.5.** Registered Users should be able to add tags to museposts.
    * **1.1.3.6. For Special Registered Users**
       * **1.1.3.6.1.** Special Registered Users shall be able to add photos to events.
       * **1.1.3.6.2.** Special Registered Users shall be able to add audio to events.
@@ -55,28 +54,43 @@
       * **1.1.3.6.5.** Special Registered Users should be able to add tags to events.
 
 * **1.1.4. Search Conditions**
-   * **1.1.4.1.** Users shall be able to search posts and events based on username.
-   * **1.1.4.2.** Users shall be able to search posts and events based on a specific string in stories.
-   * **1.1.4.3.** Users shall be able to search posts and events based on tags.
+   * **1.1.4.1.** Users shall be able to search museposts and events based on username.
+   * **1.1.4.2.** Users shall be able to search museposts and events based on a specific text.
+   * **1.1.4.3.** Users shall be able to search museposts and events based on tags.
 
 * **1.1.5. Homepage**
-   * **1.1.5.1.** Homepage shall contain a map-view section where users can see previously posted posts in a map as pins.
-   * **1.1.5.2.** Users can go to a specific location and see all the posts there int the map.
+   * **1.1.5.1.** Homepage shall contain a musepost form, live feed and muskeleton frame.
+   * **1.1.5.2. For Special Registered Users**
+      * **1.1.5.2.1.** Homepage shall contain an event form.
 
 * **1.1.6. Profile page**
-   * **1.1.6.1.** Users shall be able to see their posted posts in their profile pages.
-   * **1.1.6.2.** Users should be able to edit his/her posts in their profile pages.
-   * **1.1.6.3.** Users should be able to delete his/her posts in their profile pages.
+   * **1.1.6.1.** Registered users shall be able to see their museposts and avatars.
+   * **1.1.6.2.** Registered users should be able to edit their museposts and avatars.
+   * **1.1.6.3.** Registered users should be able to delete their museposts and avatars.
+   * **1.1.6.4. For Special Registered Users**
+      * **1.1.6.4.1.** Registered users shall be able to see their events.
+      * **1.1.6.4.2.** Registered users shall be able to edit their events.
+      * **1.1.6.4.3.** Registered users shall be able to delete their past events.
+
+* **1.1.7. Privacy page**
+   * **1.1.7.1.** Privacy page shall contain ...
+
+* **1.1.8. Muskeleton Frame**
+   * **1.1.8.1.** Muskeleton frame contains fixed livechat and navigation bar.
+   * **1.1.8.2. Navigation Bar**
+      * **1.1.8.2.1.** A bar that contains search bar, profile page link, recommendation page link, notifications and menu.
+      * **1.1.8.2.2. Menu**
+         * **1.1.8.2.2.1.** A list that contains ads management page link, settings page link and log out.
 
 ### 1.2. System Requirements
 
 * **1.2.1. Recommendation**
-   * **1.2.1.1.** System shall recommend posts.
+   * **1.2.1.1.** System shall recommend museposts.
       * **1.2.1.1.1.** Recommendations shall be based on likes.
       * **1.2.1.1.2.** Recommendations shall be based on location.
       * **1.2.1.1.3.** Recommendations shall be based on tags.
       * **1.2.1.1.3.** Recommendations shall be based on tags.
-      * **1.2.1.1.4.** Recommendations shall be based on the date of the post.
+      * **1.2.1.1.4.** Recommendations shall be based on the date of the musepost.
       * **1.2.1.1.5.** Recommendations shall be based on the story text itself.
 
 
