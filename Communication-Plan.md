@@ -1,8 +1,6 @@
 Meeting Type | Audience | Subject | Where | Delivery Method | Frequency
 ------|------|------|-------|------|------
-Weekly meeting | All team members | Weekly challenge discussion and task distribution | Any available room in BM | Face to face / Synchronous | Every Monday
-Online meeting | All team members | Reviewing what we have done | Skype | Online / Synchronous | When needed
-General | All team members | Weekly discussions about task of the week | Slack | Online / Asynchronous | Every week
-General | All team members | Weekly building the agenda | Whatsapp | Online / Asynchronous | When needed to notify members
-Project meeting | All team members | Weekly notes and problems | Github | Online / Asynchronous | When issues are created
-Customer meeting | All team members and customer | Deciding on customer demands | Piazza | Online / Asynchronous | Ps hours
+Weekly meeting | All team members | Weekly challenge discussion and task distribution | Hangouts | Online / Synchronous | Every Saturday 9:00 PM
+General | All team members | Weekly discussions about task of the week | Whatsapp | Online / Asynchronous | When needed
+Development | DEV team | Discussion of Weekly technical tasks | Hangouts | Online / Synchronous | Every Friday 9:00 PM
+Product | Business team | Discussion of Weekly Business decisions | Hangouts | Online / Synchronous | Every Sunday 11:00 AM
