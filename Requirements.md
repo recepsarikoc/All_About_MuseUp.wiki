@@ -12,6 +12,7 @@
 * **Event**: A post that may contain location, date, photos, album photos, audios and quotes.
 * **Profile Page**: A page that holds information related to user.
 * **Tag**: A keyword for classifying posts and events.
+* **Muskeleton Frame**: Muskeleton frame is a frame that contains fixed livechat and navigation bar.
 
 ## 1.Functional Requirements
 	
@@ -59,9 +60,11 @@
    * **1.1.4.3.** Users shall be able to search museposts and events based on tags.
 
 * **1.1.5. Homepage**
-   * **1.1.5.1.** Homepage shall contain a musepost form, live feed and muskeleton frame.
-   * **1.1.5.2. For Special Registered Users**
-      * **1.1.5.2.1.** Homepage shall contain an event form.
+   * **1.1.5.1.** Homepage shall contain a musepost form and muskeleton frame.
+   * **1.1.5.2. For Registered Users**
+      * **1.1.5.2.1.** Homepage shall contain a live feed.
+   * **1.1.5.3. For Special Registered Users**
+      * **1.1.5.3.1.** Homepage shall contain an event form.
 
 * **1.1.6. Profile page**
    * **1.1.6.1.** Registered users shall be able to see their museposts and avatars.
@@ -72,8 +75,13 @@
       * **1.1.6.4.2.** Registered users shall be able to edit their events.
       * **1.1.6.4.3.** Registered users shall be able to delete their past events.
 
-* **1.1.7. Privacy page**
-   * **1.1.7.1.** Privacy page shall contain ...
+* **1.1.7. Settings page**
+   * **1.1.7.1.** Settings page shall contain profile settings and login credentials.
+      * **1.1.7.1.1.** Profile settings consist of fullname, username, user bio.
+      * **1.1.7.1.2.** Login credentials consist of user e-mail, user password.
+      * **1.1.7.1.3.** Sharing settings consist of profile sharing and private account.
+         * **1.1.7.1.3.1.** Profile sharing consists of profile photo, bio, fullname.
+         * **1.1.7.1.3.2.** Private account is an account where posts can only be seen by the followers.
 
 * **1.1.8. Muskeleton Frame**
    * **1.1.8.1.** Muskeleton frame contains fixed livechat and navigation bar.
