@@ -63,8 +63,8 @@
    * **1.1.5.1.** Homepage shall contain a musepost and muskeleton.
    * **1.1.5.2. For Registered Users**
       * **1.1.5.2.1.** Homepage shall contain a live feed.
-   * **1.1.5.3. For Special Registered Users**
-      * **1.1.5.3.1.** Homepage shall contain an event form.
+      * **1.1.5.2.2. For Special Registered Users**
+         * **1.1.5.2.2.1.** Homepage shall contain an event form.
 
 * **1.1.6. Profile page**
    * **1.1.6.1.** Registered users shall be able to see their museposts and avatars.
@@ -97,7 +97,6 @@
       * **1.2.1.1.1.** Recommendations shall be based on likes.
       * **1.2.1.1.2.** Recommendations shall be based on location.
       * **1.2.1.1.3.** Recommendations shall be based on tags.
-      * **1.2.1.1.3.** Recommendations shall be based on tags.
       * **1.2.1.1.4.** Recommendations shall be based on the date of the musepost.
       * **1.2.1.1.5.** Recommendations shall be based on the story text itself.
 
@@ -116,8 +115,5 @@
    * **2.2.2.** The language of the application shall be in English.
    * **2.2.3.** Users shall navigate to every page within the application using at most 3 links.
 
-* **2.3 Annotation**
-   * **2.3.1.** The W3C Web Annotation Data Model shall be used to annotate items.
-
-* **2.4 Performance**
-   * **2.4.1** The system should be able to respond to requests within 3 second with at least 16 mbit internet speed.
+* **2.3 Performance**
+   * **2.3.1** The system should be able to respond to requests within 3 second with a decent internet speed.
